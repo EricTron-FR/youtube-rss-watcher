@@ -12,27 +12,23 @@ Monitor YouTube channels via RSS feeds and get notified on Discord when new vide
 
 ## How to get a YouTube channel RSS feed URL
 
-YouTube provides an RSS feed for every channel. To get it:
+YouTube provides an RSS feed for every channel. You just need the channel ID.
+
+**Easiest method:**
 
 1. Go to the YouTube channel page
-2. View the page source or inspect the page (`Ctrl+U` or `Cmd+U`)
-3. Search for `channel_id` — you'll find something like:
-
-   ```
-   https://www.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx
-   ```
-
-4. Take the channel ID (the part starting with `UC...`) and plug it into this URL:
+2. Click on **More** (>) → **Share channel** → **Copy channel ID**
+3. Plug the ID into this URL:
 
    ```
    https://www.youtube.com/feeds/videos.xml?channel_id=YOUR_CHANNEL_ID
    ```
 
-**Alternative — quick method:**
+**Alternative — from page source:**
 
 1. Open the YouTube channel in your browser
-2. Look at the URL — if it shows `/channel/UCxxxxx`, the ID is right there
-3. If the URL shows `/@username` instead, open the page source and search for `externalId` or `channel_id` to find the actual ID
+2. View the page source (`Ctrl+U` or `Cmd+U`)
+3. Search for `externalId` or `channel_id` to find the ID (starts with `UC...`)
 
 **Example:**
 
