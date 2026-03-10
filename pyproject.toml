@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-rss-watcher"
+version = "0.1.0"
+description = "Watch YouTube channels via RSS feeds"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
